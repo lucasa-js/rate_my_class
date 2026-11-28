@@ -1,0 +1,650 @@
+{
+  "source": {
+    "slug": "uci-ics-discord-class-opinions",
+    "name": "“The New UCI ICS Discord Class Opinions” (community document, started 2025)",
+    "description": "A shared document compiled by members of the UCI ICS Discord community. Entries are signed with the contributors' Discord names and usually note the professor and term as written by the contributor.",
+    "file_name": "The New UCI ICS Discord Class Opinions.pdf"
+  },
+  "opinions": [
+    {
+      "course_code": "ICS 6B",
+      "professor": "Gassko",
+      "term": null,
+      "experience": "unknown",
+      "body": "Gassko W zybooks and I love counting – A",
+      "position": 1
+    },
+    {
+      "course_code": "ICS 6B",
+      "professor": "Gassko",
+      "term": "F22",
+      "experience": "unknown",
+      "body": "Gassko F22 Interesting start to my first year. Gassko’s lecturing style is unlike other instructors — she doesn’t lecture during lecture times. Instead, the course is built on a flipped classroom format, where most of your learning is done through the ZyBook (and through videos that fill in some of the knowledge gaps). In my quarter, she used specification grading, though this is no longer the case for current offerings of 6B.\n\nUnfortunately, for this reason, there is a lot of busywork — Gassko just provides you with the structure you need to learn, but nearly all the learning is done by yourself. You need to read the assigned ZyBooks section, do the participation activities, do the in-lecture activities, do the homeworks, and several midterms. It may get overwhelming, so stay on top of things. Exams will throw slight curveballs at you to separate people who understand the content from those who just regurgitate the textbook.\n\nContent-wise, it’s pretty standard. You get a very simple overview of several topics of discrete math, but nothing really too in-depth (later courses will expand on this simple foundation). This includes logic, set theory, graph theory, Boolean algebra, and more.\nOverall, this class is one of the first litmus tests for how you’ll do in this major. If you fail to understand the concepts, you are going to have a rough time in later courses.\n\nI know Gassko has a very low reputation, but trust me when I say that she’s unironically the best (i.e. least bad) professor of those teaching ICS 6B. – Coder",
+      "position": 2
+    },
+    {
+      "course_code": "ICS 6B",
+      "professor": "Gassko",
+      "term": "F23",
+      "experience": "unknown",
+      "body": "Gassko F23 A true weeder course meant to test how willing you are to do daily work and learning for a CS degree. Grades are much more reasonable than Hayes. Showing up to class became unnecessary as most work was done from home and in class assignments could be done from home, except for the 5 midterms. Use this class to decide if you want to do CS. – Deca",
+      "position": 3
+    },
+    {
+      "course_code": "ICS 6B",
+      "professor": "Gassko",
+      "term": "F23",
+      "experience": "unknown",
+      "body": "Gassko F23: Took this course when she had specification (spec) grading, so the experience may be a little different to current iterations of the course. She is generous on opportunities to make up for your grade with her exam retakes that occur a week after the exam took place (I believe this is still in place for current class iterations). She teaches the most difficult topics first. There is a great amount of support for this course.\nLA office hours were the most beneficial for my learning, allowing me to feel more comfortable asking questions and meeting other people in the major, which is good for first years and transfers. Although there were a lot of modules to complete each week on Zybooks, they helped me understand the content. I enjoyed the structure of this course and the amount of content I learned from it. Stuff even feels repetitive to learn at a certain point. – Julia10fghy",
+      "position": 4
+    },
+    {
+      "course_code": "ICS 6B",
+      "professor": "Gassko",
+      "term": "F23",
+      "experience": "unknown",
+      "body": "Gassko F23: Professor Gassko is usually considered the most educational and most difficult instructor for 6B. The course is a lot of work but straightforward if you do your best on every reading and assignment. It is a fully flipped course, so lecture times are for in-class activities, and traditional lectures are asynchronous video-quizzes. This is a spectacular course for anyone interested in theory or math. It is front heavy, meaning that it gets easier throughout the quarter. Learning Assistants are very available during lecture and hold their own office hours. The course content is extremely valuable in algorithms and is a better introduction to proofs than the corresponding course in the Math Department. - Rose",
+      "position": 5
+    },
+    {
+      "course_code": "ICS 6D",
+      "professor": "Dillencourt",
+      "term": null,
+      "experience": "unknown",
+      "body": "Dillencourt W zybooks - A",
+      "position": 6
+    },
+    {
+      "course_code": "ICS 6D",
+      "professor": "Zhang",
+      "term": "S23",
+      "experience": "unknown",
+      "body": "S23 Zhang – Coder A very disappointing follow-up to ICS 6B with Gassko. Zhang is the exact opposite of Gassko — she does an active lecturing style (albeit still quite hands-off) and does not require you to read ZyBook passages. Her fatal flaw is that her lectures are quite literally just summaries of the ZyBook passages. She doesn’t exactly add much to them — the entire course essentially functions like “Professor ZyBooks” with Zhang as the dedicated messenger. Discussion sections are useful since they actually expand beyond the bare basics and fill in the content gaps, but one can’t help but wonder if this course feels a little too bare-bones for you to feel confident in the content.\n\nExams are straightforward — questions tend to be replicas of the ZyBook questions with different values, so there’s no real surprise there. For this reason, grades tend to be astronomically higher than what is considered typical in this course, but you have to wonder how many of those students know what they’re missing out on. A course doesn’t need to be challenging for students to learn effectively from it, but these questions felt way too cookie-cutter to be effective for student learning.\n\nWhile taking the course, you might think this is pretty fine — no glaring issues, Zhang teaches the content, you do well on the exams. Content-wise, it’s not bad — quite a bit more mathematical, but still very doable. This is why her ratings tend to be really high.\nIt’s only in retrospect that you see how little Zhang prepared you when you start taking courses that require a strong understanding of the content.",
+      "position": 7
+    },
+    {
+      "course_code": "ICS 6D",
+      "professor": "Gassko",
+      "term": "W24",
+      "experience": "unknown",
+      "body": "Gassko W24: Completed immediately after taking 6B with Gassko, which prepared me well as the beginning of this course includes a lot of information that you learn from her 6B. Attend a discussion section with a TA you can learn from; I don’t think they count attendance. Don’t skip discussions—you might fall into a hole of thinking you know what you’re doing when you’re actually really confused, which makes it difficult to fully understand the content. Do lots of induction proof practice and practice problems in general. The content in this course is difficult but a lot of support is provided to help you learn. She teaches the most difficult topics first. You need to consistently practice and ensure you understand the content; 3 midterms and a final exam where you can make up each section + extra credit. Graded homework. – Julia10fghy",
+      "position": 8
+    },
+    {
+      "course_code": "ICS 6D",
+      "professor": "Gassko",
+      "term": "W24",
+      "experience": "unknown",
+      "body": "Gassko W24: Professor Gassko is also considered the best and hardest instructor for 6D. The focus of this course is more on computation that in 6B, with fewer new concepts. However, the concepts are more difficult and more prone to mistakes, so diligence in assignments and readings is even more important here. The Learning Assistants follow the same model as in 6B. The course content is very applicable to other areas, especially algorithms, so don’t slack off. - Rose",
+      "position": 9
+    },
+    {
+      "course_code": "ICS 6D",
+      "professor": "Jarecki",
+      "term": "F24",
+      "experience": "unknown",
+      "body": "Jarecki F24: Jarecki is a very nice guy. His lectures were a bit intimidating, often ending up with a bunch of scribbles on the whiteboard, but were good if you followed along.\nFour tests on boolean logic, induction, modular arithmetic and number theory (cryptography is his area of research), and counting. TA Philip (one of Jarecki’s PhD students) ran a review session literally the night before each test, probably saving hundreds of GPA points overall. - Theo",
+      "position": 10
+    },
+    {
+      "course_code": "ICS 6N",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "Dont take 6N – Deca ○ I hate linear algebra – Julia10fghy ○ I beg you, take MATH 3A instead. – Coder",
+      "position": 11
+    },
+    {
+      "course_code": "ICS 32",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "Ibrahim F23: Professor Ibrahim’s course was easy compared to others’ but is no longer available. The course was an introduction to working with libraries in Python, such as the socket library and tkinter. The grading model was very forgiving and the course pace was slow. - Rose",
+      "position": 12
+    },
+    {
+      "course_code": "ICS H32",
+      "professor": "Thornton",
+      "term": "F22",
+      "experience": "unknown",
+      "body": "F22 Thornton – Coder This class is fast-paced, and this is made clear from the start — if you are enrolled in this course, you should theoretically have prior programming experience and should therefore be able to pick up a new language really quickly. The bare basics of Python syntax are taught in the first two weeks, and then it’s straight into normal ICS 32 content.\nThis expands your horizons from programming simple programs to using this language for possible real-world applications by applying Python’s vast libraries.\n\nThornton’s projects reflect this — every project is geared toward what could perhaps be adjacent to a real-world application of your programming skills, and there is very little starter code. For this reason, expect to spend a lot of time on these projects. You are essentially programming an entire application from near-scratch (according to specifications). This means hundreds of lines of code. For most people, this will be extremely daunting (realistically, your longest program in high school probably barely cracked 100 lines), but in the end, it is very rewarding.\n\nReinforcement sets are assigned (almost) weekly, and they help reinforce the content you’ve learned in the lecture by asking you to consider a different approach, explain the “why” behind something, or write up a small program. These skills will be crucial for the final (but really, it’s just good for learning in general).\n\nIn lectures, Thornton essentially presents the notes he has written up on his website, usually with live demonstrations of code writing. Some people might find this dry or repetitive (and thus skip out on attending lectures altogether), but I personally found this to be very eye-opening and insightful. While you could perform well on all the assignments and ace the final without attending a single lecture, there is something special about hearing the insights and thoughts in real-time to understand why Python does what it does.",
+      "position": 13
+    },
+    {
+      "course_code": "ICS H32",
+      "professor": "Thornton",
+      "term": "F23",
+      "experience": "unknown",
+      "body": "Thornton F23: Ensure you double check that all files are included when you run the command he provides you to make the submission file; they are not lenient if you accidentally miss a file despite providing proof it was a genuine mistake. His notes are exactly like his lectures. Try to meet friends in lab hours. Ensure you know how to program and work with paths, recursion/nested dictionaries, and matrices. Understand the behavior of functions, tracing code, error handling, url creation, pointers and their implications, mutability vs. immutability, and Pygame. – Julia10fghy",
+      "position": 14
+    },
+    {
+      "course_code": "ICS 33",
+      "professor": "Thornton",
+      "term": "W23",
+      "experience": "unknown",
+      "body": "W23 Thornton – Coder A well-done sequel to ICS 32A, diving even deeper into Python’s design and the possibilities of everyone’s favorite snake-like programming language. By the time you end this course, you’ll have a very deep understanding of Python and why it is designed the way that it is, while also learning other core components of CS (like O-notation and OOP) in the process. It is also widely considered one of the “weeders” of the CS major, and I agree with that statement. Do not underestimate this course. Even if you got through 32A with no effort, I would strongly suggest that you actually give it your all this time. He has nerfed the course since I took it, but I think it’s still a pretty challenging course.\n\nThe course structure is the same, but the content is much more difficult to wrap your head around, since it gets really deep into the nooks and crannies of a language you learned the basics of approximately 3 (or maybe 6) months ago. A lot of the comments I made about ICS 32A can also be applied to ICS 33.\n\nHowever, be wary of the final. Due to the sheer difficulty of the course content, this final is not merciful in the slightest. You can read the notes all you want, but if you don’t have a good understanding for why everything is the way that it is (this means you should generate hypotheses and test them yourself to solidify your understanding), you will struggle immensely. Niche details and edge cases are very likely to show up, but they can be reasoned about very well if you have a solid understanding.",
+      "position": 15
+    },
+    {
+      "course_code": "ICS 33",
+      "professor": "Thornton",
+      "term": null,
+      "experience": "unknown",
+      "body": "Thornton W23/S24: Took the W23 course but took the S24 final due to personal reasons. I studied all the notes a few hours before the exam and I did above average despite taking the course the quarter before. Try to develop a good understanding of the content by attending lectures, reviewing notes, and completing projects. Understand the Python Data Model i.e. purpose of each of the functions and how they work with one another. Put effort into understanding the practice sets. – Julia10fghy",
+      "position": 16
+    },
+    {
+      "course_code": "ICS 33",
+      "professor": "Thornton",
+      "term": "W24",
+      "experience": "unknown",
+      "body": "Thornton W24: Professor Thornton is currently the only instructor for 33. I did not attend any lectures because they follow his online notes very closely, and I scored about 75% on the final exam (above average). The other part of my grade was problem sets, which were fine, and projects, which were very difficult and prepared me very well for the rest of the programming and algorithms curriculum. - Rose",
+      "position": 17
+    },
+    {
+      "course_code": "ICS 45C",
+      "professor": "Klefstad",
+      "term": "S23",
+      "experience": "unknown",
+      "body": "S23 Klefstad – Coder Klefstad does get a lot of criticism for his disorganization, but for the most part, this was a solid class to transition you out of Python and into C++. Homeworks were (mostly) well made, and the homework quizzes tangled very well with the assignment the quiz was based on. However, understand that this is a Klefstad class, and that this means several things:",
+      "position": 18
+    },
+    {
+      "course_code": "ICS 45C",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "Ungodly amounts of deadlines (Reading Quiz, Homework, Homework Quiz)",
+      "position": 19
+    },
+    {
+      "course_code": "ICS 45C",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "Erratic (and also completely irrelevant) anecdotes about his personal life",
+      "position": 20
+    },
+    {
+      "course_code": "ICS 45C",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "Lots of small mistakes and posting assignments/autograders late.\n\nIf you can deal with that, you’re fine, and you’ll learn quite a bit too. You start out with the bare basic syntax, then progress to one of the most important data structures of undergraduate programming assignments — the linked list. Know this thing inside and out. It will show up again in future courses, where you’re expected to be proficient in using its interface (or even programming one from scratch).\n\nBeyond that, you learn the basics of OOP in C++ and then progress to some useful structures and functions in the C++ standard library (std::vector being the big one).",
+      "position": 21
+    },
+    {
+      "course_code": "ICS 45C",
+      "professor": "Klefstad",
+      "term": "S24",
+      "experience": "unknown",
+      "body": "Klefstad S24 Treat this class like a HS foreign language, where you have daily work to learn a new language and his format for the class makes complete sense. The work isn’t hard though, much easier than 33, it just can’t be slacked on. - Deca",
+      "position": 22
+    },
+    {
+      "course_code": "ICS 45C",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "Nadia Ahmed F24: Midterm then final. Just come to lecture, pay attention, and then review her notes before the midterm and final. Her lab support room was very small but talking to other students and TAs was very helpful. If you have taken Java in the past, the syntax will feel similar to you so things will feel intuitive. Her projects are pretty straight forward (and will probably be better with future course iterations) but the last project (Templates & Vectors) was probably the most difficult. I learned a lot from her course and enjoyed her lectures; sometimes she will mention small things in lectures that are important that are not in the slides, so be wary. – Julia10fghy",
+      "position": 23
+    },
+    {
+      "course_code": "ICS 45C",
+      "professor": "Klefstad",
+      "term": "S24",
+      "experience": "unknown",
+      "body": "Klefstad S24: Professor Klefstad is considered, by some, the best instructor for 45C.\nThere are weekly quizzes and mostly weekly programming projects. Professor Klefstad’s recommended readings are a curated selection from several online texts, and are immensely helpful for learning the language in combination with the projects. The course is, as other programming courses, very difficult but very useful for learning the language well and deeply. - Rose",
+      "position": 24
+    },
+    {
+      "course_code": "ICS 45J",
+      "professor": "Navarro",
+      "term": null,
+      "experience": "unknown",
+      "body": "Navarro SumII25 As a 5 week class, it is kind of intensive with 2 coding assignments due each week and multiple in class assignments per lecture. Otherwise, it is not a hard class. It teaches you Java as if you didn’t know any programming language and is much easier than 33. - Deca",
+      "position": 25
+    },
+    {
+      "course_code": "ICS 46",
+      "professor": "Shindler",
+      "term": "F23",
+      "experience": "unknown",
+      "body": "F23 Shindler – Coder This is another one of the so-called “weeders” of the CS major — it goes in-depth into the various data structures (and some algorithms) that will be very useful for problem solving. These are quite foundational to CS as a whole, so it is of utmost importance that you learn and understand these topics. It uncovers the layer of abstraction below commonly used structures like the map/dictionary, allowing you to understand why the time complexity of various operations are what they are. The various algorithms you learn in this course will be very applicable to later courses, so make sure you understand them.\n\nThe class is to some extent a flipped classroom, though not to the extent of Gassko. You do readings before class to introduce the material and get a general understanding of the basic structure/algorithm, then the associated lecture primarily focuses on applications of and problem-solving with that structure/algorithm.\n\nProjects usually have you implement a data structure or algorithm. They typically do not cause issues, but in the case of projects that ask you to implement a structure, they can be quite long.\n\nExams are “just right” difficulty-wise, with some freebies thrown in there to test basic knowledge and then some harder application problems like those seen in lecture. This is one of the first courses you’ll encounter where “knowing the programming language” isn’t enough to do well in the class. These applications require creativity and insight, and really, the only tried and true method to get good at cracking these problems is practice.\nYou’ll hopefully be doing a lot of that during this course through the problem sets.",
+      "position": 26
+    },
+    {
+      "course_code": "ICS 46",
+      "professor": "Klefstad",
+      "term": "W25",
+      "experience": "unknown",
+      "body": "Klefstad W25: The amount of work for this class can feel a bit overwhelming, there are weekly quizzes and weekly projects. He was nice at times and gave an additional extension if the entire class was struggling. It seems like he will also be implementing more code reviews due each week. Enjoyed his lectures. Keep up with the EdDiscussion AT ALL TIMES—one of his quizzes was very based on content people were discussing on Ed, which many people missed. – Julia10fghy",
+      "position": 27
+    },
+    {
+      "course_code": "ICS 46",
+      "professor": "Shindler",
+      "term": "F24",
+      "experience": "unknown",
+      "body": "Shindler F24: Professor Shindler is a phenomenal instructor. The course was composed of a few exams and mostly weekly programming projects. Professor Shindler uses active learning: lectures are heavily interspersed with short activities that may be completed with other students. The lectures, along with the projects, are much more useful than the Zybooks text. Lectures also contain information that is not in the text, such as explanations of novel data structures like Cuckoo hash tables and crumple trees, which are implemented in projects. Professor Shindler is one of the instructors at UCI whose class I do not want to skip. - Rose",
+      "position": 28
+    },
+    {
+      "course_code": "ICS 46",
+      "professor": "Shindler",
+      "term": "F24",
+      "experience": "unknown",
+      "body": "Shindler F24: Shindler will not be on ICS 46 for the foreseeable future, which is unfortunate. Everything Rose said above is true. The extra effort to take a Shindler course will pay off significantly in the long run (see CS161). - Theo",
+      "position": 29
+    },
+    {
+      "course_code": "ICS 51",
+      "professor": "Nicolau",
+      "term": "S23",
+      "experience": "unknown",
+      "body": "S23 Nicolau – Coder Sleeper course. Nicolau puts like zero effort into lecturing, and as you would expect, students put like zero effort into the class. The premise of the course is simple — start at the transistor level, then slowly work your way up the levels of abstraction. You then learn the gates, learn several components, and then eventually build up to a concise model of the von Neumann architecture that runs inside nearly every classical computer today. On the side, you learn how to code in MIPS assembly. On the surface, this makes for a really fun course.\n\nIn practice, Nicolau has extremely old slides that haven’t been updated in probably at least a decade, the TAs are in charge of teaching you the assembly component through their discussions, and the exams have almost nothing to do with the lectures.\nRealistically, you learn how to do these exams through the homework assignments, and then you just regurgitate the same exact procedure on the actual exam.\n\nRealistically, you’re going to self-learn the entire time. The actual lecture content isn’t bad, though you’re probably going to doze off because Nicolau just cannot explain concepts concisely and will spend half of lecture explaining how a basic flip-flop or MUX works.",
+      "position": 30
+    },
+    {
+      "course_code": "ICS 51",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "Wong-Ma F25: Great lecturer and cares a lot about her students. Put effort into studying the theory aspects of this course since they can be conceptually difficult to understand.\nHer lecture notes are super detailed and I wish I reviewed those before each of her quizzes. She does theory and coding quizzes, though you will likely do fine on your coding quizzes if you do the work yourself (you will get very familiar with MIPS).\nDefinitely go to lab hours because her staff are very helpful and smart! Always do the practice quizzes because they’re very similar to the final exam. Start early on the projects. This class allowed me to grow an appreciation for low-level programming. – Julia10fghy",
+      "position": 31
+    },
+    {
+      "course_code": "ICS 51",
+      "professor": "Dutt",
+      "term": "S24",
+      "experience": "unknown",
+      "body": "Dutt S24: Professor Dutt is interested in teaching, but his lectures closely followed the text so I did not attend. The readings are very useful and the course is straightforward if you are able to keep up with readings and the programming projects, which are not as difficult as in other programming courses but still require significant effort. The text is decent, and also teaches material for 53, though it is not used in that course. Course grades were curved bimodally, meaning that a decent number of people received A’s but many people had their grades lowered to C’s. 6B gives a great head start. - Rose",
+      "position": 32
+    },
+    {
+      "course_code": "ICS 53",
+      "professor": "Wong-ma",
+      "term": "S24",
+      "experience": "unknown",
+      "body": "S24 Wong-ma – Coder This course is a textbook example of “you get what you put into it.” This course has a reputation for being the hardest lower-division course in the CS major — I disagree, believing that this honor belongs to ICS 46. It is, however, the lower-division course with the heaviest workload, and that seems entirely reasonable since the course is 6 units.\n\nAs for Wong-ma, you either love her or you hate her. She’s designed a rigorous course and has put up with a lot of students complaining about the difficulty of it — as you would expect, her patience has waned thin, and for good reason.\n\nIt’s a good course, but it demands a lot of you (this work actually does benefit your learning experience). Make sure you can actually spare the time to attend lectures, go over concepts, and ask for help. It’s a course you should ideally take when you feel ready to tackle it, but do not put it off until your final year. This is still a course you should take relatively early, ideally when you feel most comfortable with pointer arithmetic and C++ programming (so if you performed well in ICS 45C and ICS 46, take ICS 53 immediately). Even if you never plan on going into systems programming, a good chunk of the concepts presented here are pretty important. You start with a 2-week crash course in C (unironically the heaviest part of the class) before going into the shell, memory allocation, threading, and caching.\n\nThis is not a course you want to slack off in — you will fall behind if you do. If you stay on top of things, you will be fine. As long as you understand the concepts, the mini-tests/midterms (whatever term she feels like using for the quarter) are honestly not bad, and they are extremely doable. Final is a bit of a leg-up in difficulty but is still very manageable. Just watch out for the homeworks — they can be complicated and long.",
+      "position": 33
+    },
+    {
+      "course_code": "ICS 53",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "Wong-Ma W25: Professor Wong-Ma is not only the only instructor for 53 but one of the best instructors in the department. She follows an active learning model by calling on people in lecture, giving live analogy demonstrations, and occasionally having students volunteer to participate in the demonstrations. I did not use the course text, only lectures.\nThe programming projects are, again, very difficult but very interesting. The exams are fine. This course made me interested in systems programming and design. 51 knowledge is mostly not used. - Rose",
+      "position": 34
+    },
+    {
+      "course_code": "CS 112",
+      "professor": "Majumder",
+      "term": null,
+      "experience": "unknown",
+      "body": "Majumder Love love love this topic but the profs available really hold this class and 11X as a whole back. If u know ur interested take anyway. Lots of math that was okay to learn but very poorly taught; self taught most of it. W Siggraph and ooo cool cartoons and pretty pictures -A",
+      "position": 35
+    },
+    {
+      "course_code": "CS 117",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "Fowlkess W hands on experience and you get to choose whatever u want to make if wanted. I did the default class project of scanning an object and 3d reconstructing a model. I scanned a fish. Prof is nice but his lecturing can be a bit over information overload if uve never done anything related. - A",
+      "position": 36
+    },
+    {
+      "course_code": "CS 121",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "Krone-Martins Class makes for a cool project (search engine) and is a fun experience if you’ve never had that experience working on a big coding group project before. Many opportunities to implement more than what the class asks for for to make the project resume “worthy”, like PageRank and stuffs. Took with Krone-Martins -A",
+      "position": 37
+    },
+    {
+      "course_code": "CS 121",
+      "professor": "Lopes",
+      "term": "S25",
+      "experience": "unknown",
+      "body": "Lopes S25 The class teaches some really cool things and gives you the opportunity to work on a sizable project with a group. However the class is held back by its offering size, because the machines that run 1 of the 3 projects simply can’t handle the amount of students in that class. You are required to do an interview for your code after the projects, but that too is limited by the slots TAs can provide. - Deca",
+      "position": 38
+    },
+    {
+      "course_code": "CS 122A",
+      "professor": "Wong",
+      "term": null,
+      "experience": "unknown",
+      "body": "Wong ma must for anyone interested in industry as CRUD is in like 90% of jobs. Wong ma class = typically long and painful homework but u learn a lot. Dont be discouraged by grades when taking a wong ma class as long as you know u did the best u could and learned/can learn more if needed - A",
+      "position": 39
+    },
+    {
+      "course_code": "CS 122A",
+      "professor": "Nawab",
+      "term": "W25",
+      "experience": "unknown",
+      "body": "W25 Nawab – Coder Not my cup of tea, but I know a lot of students find this to be an essential course to take.\nThis class gives a brief introduction into the theory behind database design, focuses on how to write a SQL query, and ends on optimization techniques. The content in this course is good to know if you will be working with databases in the future (which is very likely).\n\nUnfortunately, one major setback for this course is how incredibly unorganized it is — this is not exactly the fault of the professor, who seems to take a hands-off approach to this course while the TAs run the class. You will have to deal with inconsistent instructions and some frustrating last-minute changes.\n\nAs for Nawab himself, he is a pretty average professor. He doesn’t exactly stand out in any way, good or bad. His lectures can be incredibly slow and dry — we definitely had issues with the lecture pacing (topics near the end were rushed because we spent way too much time on other topics).\n\nOverall, this class is undemanding — at most, you might rip your hair out over the homework. Even the group project at the end of the quarter is very simple and quick.\nJust make sure you get good at writing and interpreting queries, since this class has a lot of them.",
+      "position": 40
+    },
+    {
+      "course_code": "CS 122B",
+      "professor": null,
+      "term": "S25",
+      "experience": "unknown",
+      "body": "S25 Herold – Coder Also not my cup of tea, but if you are thinking of going into the industry for web development or software engineering, this course is a must-take. Why do I say this? Because this is a project course, and well, having a full-stack project on your resume will turn at least some heads (though CRUD apps don’t really impress recruiters anymore, unfortunately). You spend 10 weeks creating Fabflix, which is effectively just IMDb from Temu — it’s a website where users can browse for movies and purchase them. You slowly build up all the small components over time with a partner, then record a video demo to showcase the functionality of the website. There is a key focus on keeping your website secure and scalable. Have some fun with it — you should definitely be doing more than the bare minimum. These are just basic ETL pipeline shenanigans, after all.\n\nThere are three quizzes, but you really don’t have to worry about them. Don’t completely ignore them since they’re worth a decent part of your grade, but the bulk of your grade comes from the project.\n\nFair warning though: this class is undeniably heavy. If at all possible, do not take this course until you have coordinated with someone who you’d be willing to develop this project with for 10 weeks. That is, make sure you have a partner, and make sure you can work together with said partner.\n\nIn the end, I think you’ll find your efforts worthwhile. Making a project of this scale is a pretty big accomplishment, all things considered. Just make sure you know what you’re getting into first.",
+      "position": 41
+    },
+    {
+      "course_code": "CS 132",
+      "professor": "Levorato",
+      "term": null,
+      "experience": "unknown",
+      "body": "Levorato Class felt like Quizlet but I was honestly only taking this class because there were no other electives available. Final was a FRQ and HW had minimal math involved.\nFeels like if you’re genuinely interested in this topic, it would be nice to have a little more hands-on experience (engineering?) because it was mostly reading and math beyond me (the HW math is simple though). Prof. Levorato was nice though. -A",
+      "position": 42
+    },
+    {
+      "course_code": "CS 137",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "See In4matx 124",
+      "position": 43
+    },
+    {
+      "course_code": "CS 141",
+      "professor": "Klefstad",
+      "term": "F25",
+      "experience": "unknown",
+      "body": "Klefstad F25 While Klefstad engages in a war to save the school’s reputation from cheaters who made it through the lower divs, you must attempt to learn 2 relatively unused programming languages, a bunch of concepts that aren’t used in modern industry languages, and a whole book of content to answer AI generated quizzes with.\nAnd you must not be caught in the crossfire. Klefstad has set up the class so that you automatically fail if you don’t achieve a passing grade on the in-class assessments, while they are still only worth 25% of your grade each. The class is about 5 units of work and took up my Mondays-Wednesdays, so be prepared to spend time doing the weekly homework and studying for in-class quizzes. - Deca",
+      "position": 44
+    },
+    {
+      "course_code": "CS 141",
+      "professor": null,
+      "term": "S25",
+      "experience": "unknown",
+      "body": "S25 Klef Lots of textbook reading or ctrl-fing but I liked the class and klefstad is always a fun storyteller. Class relatively useless in the industry side of things but languages (lisp/prolog/java) are fun and you're introduced to some cool concepts like making an interpreter and concurrency- it’s not just languages. - A",
+      "position": 45
+    },
+    {
+      "course_code": "CS 141",
+      "professor": "Klefstad",
+      "term": "F24",
+      "experience": "unknown",
+      "body": "F24 Klefstad – Coder It’s another Klefstad course! You know what that means! Two quizzes — oh wait, there are three now? Yep, three quizzes a week. The readings for this class are even longer than those in ICS 45C, and the homeworks are even longer than those in ICS 45C.\nSame Klefstad principles but on steroids. Klefstad adds almost nothing in the lecture that you didn’t learn while doing the readings, and the final (he refers to it as a final midterm) was a huge mess. The class can be stressful for no reason (like most other Klefstad classes).\n\nContent-wise, it’s pretty fun and interesting — you go over several principles of programming languages and the questions that shape their designs. Some languages feel better suited for certain jobs than others, some languages try to do their own thing to stand out from the vast sea of choices, and others are just straight garbage (Objective C). It’s fun and interesting, even if it is a lot of breadth and not much depth.\n\nThe highlight of this class is the extra credit assignment — Klefstad highly encourages you to do it, and for good reason. You learn an up-and-coming programming language (by industry standards) and code up a past homework in that language. It’s great for expanding your horizons (and the exploration I did for this extra credit assignment really opened my eyes to the possibilities languages like Rust, Go, and Kotlin had).\n\nI found this course relatively okay… until the final midterm. Klefstad screwed up big time while transitioning from a Respondus final to a paper final, and his comments during the final were like the last straw for me. Thankfully, he pulled through with a curve, but I genuinely cannot forgive him for what he said almost 10 minutes before our final midterm was over: that he discovered a mistake on one of the questions roughly at the 30-minute mark and did not tell us about it until now, only when he started to feel guilty for not informing us about it. Just know what you’re getting yourself into if you take this.",
+      "position": 46
+    },
+    {
+      "course_code": "CS 141",
+      "professor": "Klefstad",
+      "term": "F25",
+      "experience": "unknown",
+      "body": "Klefstad F25: I guess this is normal for a Klefstad course, but there was much more work in this course than any other I have taken. Expect no fewer than five assignments a week. While a nice guy if you can spend the time to listen, I have found that Klefstad is very difficult to actually say anything to. He loves to talk about literally anything, and if you’re a normal person who doesn’t like interrupting people it’s difficult to get any words in.",
+      "position": 47
+    },
+    {
+      "course_code": "CS 142A",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "Pretty sure its literally just Demsky rn I personally thought this class was boring but I will admit I had a dope af partner and could see why it would be cool. Its like the implementation of a lot of automata topics in 162 for a bit and stuff.on Also just visitor pattern/tree traversal the class - A",
+      "position": 48
+    },
+    {
+      "course_code": "CS 142B",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "Coming soon to a bunch of people who didn’t do the prerequisite course near you",
+      "position": 49
+    },
+    {
+      "course_code": "CS 143A",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "Nalini S25: Pretty standard OS course. Most people recommend not taking this if ICS 53 is required for your major, and I think I’ll agree when I eventually take that. Not an outstanding lecturer, but obviously Nalini knows what she’s teaching and is happy to help. A few projects in Python (which is not a system language) took up a good chunk of time towards the end of the quarter. - Theo",
+      "position": 50
+    },
+    {
+      "course_code": "CS 146",
+      "professor": "Hayes",
+      "term": "F25",
+      "experience": "unknown",
+      "body": "Hayes F25 This is actually a cool class if you are looking to become a Unix power user.\nThe Hayes warnings don’t really apply for this class, because he is actually passionate about this subject, doesn’t have to use canvas, and still has a small class enrollment.\nRemembering concepts from 53 or 143a will greatly help with the conceptual part of this class, from there you just have to learn shell scripting and some unix specifics. - Deca",
+      "position": 51
+    },
+    {
+      "course_code": "CS 161",
+      "professor": "Dillencourt",
+      "term": null,
+      "experience": "unknown",
+      "body": "Dillencourt Leetcode theory 101 and zybooks - A",
+      "position": 52
+    },
+    {
+      "course_code": "CS 161",
+      "professor": "Shindler",
+      "term": "W24",
+      "experience": "unknown",
+      "body": "W24 Shindler – Coder Skills from ICS 6B, 6D, and 46 have all built up to this moment — this course takes a deep dive into several well-known problem-solving techniques for various CS problems.\nAstute programmers might recognize a lot of these techniques from LeetCode.\n\nThe problem-solving skills you will develop in this course definitely will aid your job search, and it is one of the courses where the content of it is fundamental to technical interviews. You cover divide and conquer, dynamic programming, and the greedy algorithm (Shindler has since added a fourth paradigm: network flow). Each of these get a whole unit dedicated to them, where various different problems that can be solved with this paradigm are presented in lecture, in discussion sections, and in problem sets.\n\nExams are simple — demonstrate basic knowledge of the problems discussed in lecture, then demonstrate that you can apply the programming paradigm to a new problem you haven’t seen before. The latter part is worth the majority of your grade in this class — you get two chances: once on the topic exam and once on the final. In other words, your biggest priority should be figuring out how to solve problems using the programming paradigms you learn in this course. This model does not reward regurgitation, so make sure you get good at applying these algorithms.\n\nThese skills are very useful, and the problem-solving skills will follow you as you progress through your programming education and career.",
+      "position": 53
+    },
+    {
+      "course_code": "CS 161",
+      "professor": "Shindler",
+      "term": "S25",
+      "experience": "unknown",
+      "body": "Shindler S25: Yay i love shindler yay i love active learning yay – Julia10fghy",
+      "position": 54
+    },
+    {
+      "course_code": "CS 161",
+      "professor": "Shindler",
+      "term": "S25",
+      "experience": "unknown",
+      "body": "Shindler S25: Again, Professor Shindler is a phenomenal instructor (the best for 161) and the course follows the same active learning model as 46: lecture mixed with short activities. I did not use the text and only attended lectures, and studied the handouts and slides closely while I was out of town for two weeks. Exams are difficult but fair. The course concepts are pretty good for Leetcode. - Rose",
+      "position": 55
+    },
+    {
+      "course_code": "CS 161",
+      "professor": "Shindler",
+      "term": "S25",
+      "experience": "unknown",
+      "body": "Shindler S25: See above (half of the people writing these are/were LAs for the course) - Theo",
+      "position": 56
+    },
+    {
+      "course_code": "CS 162",
+      "professor": "Shindler",
+      "term": "S25",
+      "experience": "unknown",
+      "body": "S25 Shindler – Coder If you’ve taken a Shindler course, this is pretty much the same thing, but with different topics (and Shindler’s way more chill this time around). I think this course is so incredibly fundamental that I would recommend that everyone in CS take it. Computational complexity theory is just so all-encompassing in the field that I really think you’d be missing out on a good chunk of CS if you skipped this course.\n\nYou go over NFAs, PDAs, recognizability, NP-completeness, etc. — the whole deal. A good chunk of this class is dedicated to proof-writing, so be wary of that. However, all the proofs have a recognizable formula to them, so you probably don’t have to worry on that front. The four preemptible topics this time are: proving a language is regular, proving a language is context-free, proving a problem is undecidable, and proving that a problem is NP-complete.\n\nOverall, everything I said about CS 161 applies here.",
+      "position": 57
+    },
+    {
+      "course_code": "CS 162",
+      "professor": "Shindler",
+      "term": "S25",
+      "experience": "unknown",
+      "body": "Shindler S25: Yay i love shindler yay i love pumping lemma yay – Julia10fghy",
+      "position": 58
+    },
+    {
+      "course_code": "CS 162",
+      "professor": "Shindler",
+      "term": "S25",
+      "experience": "unknown",
+      "body": "Shindler S25: Professor Shindler is the only instructor for 162, and it’s also his best course, with the same active learning model. It is much easier to pass than 161, but still complicated and interesting. This course is required at some universities and should be taken by students at all interested in theory. - Rose",
+      "position": 59
+    },
+    {
+      "course_code": "CS 165",
+      "professor": "Goodrich",
+      "term": null,
+      "experience": "unknown",
+      "body": "Goodrich Leetcode the class but more and actually coding - A",
+      "position": 60
+    },
+    {
+      "course_code": "CS 165",
+      "professor": "Goodrich",
+      "term": "F24",
+      "experience": "unknown",
+      "body": "F24 Goodrich – Coder Difficulty-wise, this class is laughably easy — you take weekly Gradescope quizzes worth 10% of your grade, and the rest of your grade is concentrated into three projects that involve implementing solutions to a specific problem, collecting data on their performance, then writing a report. There is pseudo-code for nearly every single algorithm you have to code up — the brunt of the work comes from translating that pseudocode correctly. Data collection isn’t trivial, but once you nail it down for the first project, you should hopefully have very generalizable data collection code that you can modify to work with the other projects. Grading is absurdly lenient on the report — just hit all the rubric points and you’ll get full credit as long as your conclusions seem reasonable.\n\nContent-wise, it’s not a lot. With a course like this, there’s not really much to be taught, so Goodrich just fills in the lecture time by surveying several topics and problems in which algorithm analysis is applicable. You don’t really go into depth with many of the topics, so don’t expect much. It gives you a nice introduction, however, to pique your interest if you ever want to actually dive deeper.",
+      "position": 61
+    },
+    {
+      "course_code": "CS 166",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "Shion (no longer teaches here :( ) is goated and the topic is interesting. If you’re remotely interested in the topic I'd say take it if you enjoy algebra type math. Its just fun because of how out there it is. -A",
+      "position": 62
+    },
+    {
+      "course_code": "CS 166",
+      "professor": null,
+      "term": "W25",
+      "experience": "unknown",
+      "body": "W25 Fukuzawa – Coder Disclaimer that I will be heavily biased because this is the direction of research I want to go in. If you’ve taken a Shindler course, this will feel very familiar to you — printed handouts, preemptible final, high test weighting. The first third of the course is on fundamentals, the second third dives deeper into the principles of quantum information, and the final third is on the actual algorithms. Shion’s a great lecturer, though unfortunately, he will not be teaching here anymore.\n\nThe topics can definitely be intimidating, especially if your linear algebra background isn’t great. However, I’m quite impressed with Shion’s ability to actually condense these complicated topics into a digestible format. Exams are fairly standard and curved.\nHomeworks will expand on the concepts learned in lecture.\n\nIf you have any interest in this topic, I think you’ll love the course.",
+      "position": 63
+    },
+    {
+      "course_code": "CS 166",
+      "professor": null,
+      "term": "F25",
+      "experience": "unknown",
+      "body": "F25 Fukuzawa: Very good introduction to the whole quantum thing. Shion did a good job of not making the math too scary in class; some number crunching was involved on the homework. This course will hopefully be taught by Irani in the coming years.",
+      "position": 64
+    },
+    {
+      "course_code": "CS 171",
+      "professor": "Kask",
+      "term": "W24",
+      "experience": "unknown",
+      "body": "W24 Kask – Coder Ripping off the bandage here to say that this honestly might just be one of the most disorganized classes I have ever taken at UC Irvine. I’m sure Kask has at least somewhat improved since I took it, but that does not excuse how absolutely infuriating my quarter was. The course structure is kind of standard — quizzes, project, final.\nHowever, our quarter, he decided to do some experimentation. On top of the online Canvas quizzes he had in the past, he decided to add in-person quizzes on top! What on earth is the point of having both weekly Canvas quizzes and biweekly in-person quizzes?\n\nOh, now for the actual course itself. Almost everything is adopted from Prof. Lathrop’s (RIP) offering of the course, and I’m pretty sure almost nothing about it has changed since. Canvas quizzes are still annoying and vague and the AI Checkers project code is coded up in Python 3.5 or something (and at times doesn’t even function correctly).\n\nNow for the worst part — the in-person quizzes were actually disgusting. They were held through PollEv, which I mean, okay, I don’t mind that… but Kask had zero clue how to use PollEv, so like the first two in-person quiz attempts just got completely butchered.\nWhen he finally managed to get an in-person quiz working, it was… one question. No partial credit. You get that one question wrong? That’s -3% to your course grade.\nEventually, we convinced Kask to include a participation component (and downweigh the correctness part like… twice). However, that doesn’t excuse just how much of an abomination these would be, considering they had no set schedule and Kask would announce these quizzes whenever he felt like it.\n\nThe project was… fine, I guess. They really could not release the opponent AIs in a timely manner, but whatever. Pissed me off, but I was already so vexed about the in-person quiz mishaps to even care at that point.\n\nLectures were relatively unentertaining, but the content was fine, even if it was just a poor mishmash of a bunch of courses I had already previously taken.",
+      "position": 65
+    },
+    {
+      "course_code": "CS 177",
+      "professor": "Sudderth",
+      "term": "F25",
+      "experience": "unknown",
+      "body": "F25 Sudderth – Coder The course lives up to its title. I think this is honestly one of the most well-structured courses in the CS department, and I also think this is a must-take for anyone interested in the theoretical side of CS. This isn’t just a class for AI/ML enthusiasts — there are applications to computer graphics, algorithm analysis, and discrete processes.\n\nSudderth is an amazing and engaging lecturer; as cliche as it might sound, I think the slides are really just all killer, no filler. You learn about a topic (such as a continuous distribution) and then it’s immediately followed up by an application of said topic. The homeworks are primarily application-focused, testing whether you can apply specific distributions to analyze the average case of insertion sort, for instance.\n\nExams are a little on the difficult side, but Sudderth normalizes and gives bonus points for turning in your homework on time, so you don’t have to worry much about that. I honestly believe you don’t need much of a background from STATS 67 to succeed here, as long as you have at least rudimentary familiarity with the content. Overall, it’s a really great course that opens your eyes to the vast possibilities of probability applications.",
+      "position": 66
+    },
+    {
+      "course_code": "CS 177",
+      "professor": "Sudderth",
+      "term": "F25",
+      "experience": "unknown",
+      "body": "Sudderth F25: Professor Sudderth is a great instructor and the course is quite challenging for an upper-division course, while remaining interesting and straightforward with the readings. I agree, it should be taken by any students interested in theory, similar to 162. The course content reviews 67 in more depth and introduces applications in computer science, notably random algorithms, information theory, and Markov chains.\nThe course is math-heavy but not proofs-based, which lets it introduce advanced stuff in probability theory by relying sort of on intuition. - Rose",
+      "position": 67
+    },
+    {
+      "course_code": "CS 178",
+      "professor": "Berg",
+      "term": null,
+      "experience": "unknown",
+      "body": "Berg is a very knowledgable person with a very high h-index #glaze, but take ihler his voice is majestic and the slides are all copied off of him anyways. Cool stuff obviously; especially with all the AI stuff its cool to understand the mathematical models behind them; not magic. You learn mostly about forms of classifiers and regressors. - A.",
+      "position": 68
+    },
+    {
+      "course_code": "CS 178",
+      "professor": "Ihler",
+      "term": "F24",
+      "experience": "unknown",
+      "body": "F24 Ihler – Coder An impressive and comprehensive introduction to the field of machine learning. The content of this course is extremely dense (and in lecture, Ihler does cover all of these dense topics that would be better suited for a graduate course), but Ihler will distill all that content down to its bare basics when it comes time to do homeworks and exams.\nDespite this, the exams are still quite difficult, so be warned.\n\nThe course typically introduces the concepts of machine learning to you right out of the gate, then you spend the next several weeks diving deeper into several models that can be trained on the data sets, as well as tricks to make them perform better. Ihler actually covers way more models than other instructors for CS 178 typically would, covering everything from Naive Bayes to SVMs to Neural Networks to Decision Trees. However, as a result, he does have to rush through the slides, and his lectures can quickly become incomprehensible at the pace he’s going. For that reason, you should really go through the slides on your own time to digest the content.\n\nThis is an intimidating course, but it will truly broaden your perspectives by the end of it — you will learn a lot. Conceptually, this will be a significant step up in difficulty from most classes you will have taken before this point, but if you take the time to understand the content, you will come out feeling a lot more confident. Make sure you have a strong background in calculus, linear algebra, and statistics. Those are absolutely vital to success in this course, since Ihler will hit the ground running without reviewing any of the prerequisite math — he expects you to be familiar with these math concepts.",
+      "position": 69
+    },
+    {
+      "course_code": "CS 178",
+      "professor": "Ahmed",
+      "term": "S25",
+      "experience": "unknown",
+      "body": "Ahmed S25: Professor Ahmed is a good instructor but, due to personal reasons, I did not attend the course and was fine by studying the lecture slides and doing the homework, which was pretty guided. Exams were somewhat easy. From what I know about other instructors, Professor Ahmed’s course is easier than other offerings of 178 but covers less content. - Rose",
+      "position": 70
+    },
+    {
+      "course_code": "CS 179",
+      "professor": "Ihler",
+      "term": "S25",
+      "experience": "unknown",
+      "body": "S25 Ihler – Coder My general thoughts about Ihler are the same as my feelings in CS 178, so I won’t bore you with that aspect — lectures are dense, Ihler definitely knows the content well, and you will learn a lot in this course. Here, there are no exams. It’s just homeworks, a project, and weekly Canvas participation quizzes (they just check if you’ve been following along with the content — don’t worry).\n\nNow, I could copy-and-paste like two-thirds of my CS 178 thoughts here, but I won’t so as to save space. This course effectively takes the Bayesian networks and Markov chains you were introduced to in CS 171… then cranks them up to 11. Probabilistic graph models are quite huge for simulation and inference. If you are interested in AI, I think this course is a must-take. Monte Carlo methods, Ising machines, and Hidden Markov Models are all quite fundamental to the field of AI.\n\nThis is about as close to a graduate course as you’re getting with undergraduate courses. Be warned that the content is not trivial and that you’ll probably need at least some extensive math background to understand the inner workings of some of the things he’s talking about. However, I think your brain will expand tenfold if you just follow along.",
+      "position": 71
+    },
+    {
+      "course_code": "CS H198",
+      "professor": "Shindler",
+      "term": null,
+      "experience": "unknown",
+      "body": "Shindler CS-ED: Have some freedom to explore different topics under computer science education (CS-ED), which he will be supportive of yay i love shindler yay – Julia10fghy ○ The above comment is accurate and I have nothing else to add – Coder",
+      "position": 72
+    },
+    {
+      "course_code": "CS H198",
+      "professor": "Shindler",
+      "term": null,
+      "experience": "unknown",
+      "body": "Shindler F25–S27: Yes! Professor Shindler is a great research advisor, mixing a good amount of freedom and structure, and is a fun and friendly person. He gives good advice about academics and student life, provides encouragement and readings to jump into CS education research, and allows students to have equal input into the projects they work on and control over projects they propose. - Rose",
+      "position": 73
+    },
+    {
+      "course_code": "CS 199",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "CS Grad Classes If you want to fill this out add new sections for whichever Grad Class you took and want to talk about",
+      "position": 74
+    },
+    {
+      "course_code": "CS 280",
+      "professor": "Panageas",
+      "term": "F25",
+      "experience": "unknown",
+      "body": "F25 Panageas – Coder Basically a free A, but I don’t think that’s why you’re taking this course, right? Covers the whole gist of Algorithmic Game Theory, with one big topic being the computation (or approximation) of Nash equilibria in various kinds of games (normal form, potential, etc.).\nHomeworks are mainly just algorithm design or proof-writing — can be very tricky. The project at the end is just summarizing a research paper and presenting it to the class.\n\nIt’s a very interest-based course, and Panageas doesn’t expect much of you. A lot of the lecture time is just dedicated to proving theorems and whatnot. I recommend having a decent math background (more specifically, you should probably at least have some familiarity with geometry, real analysis, and optimization for best results). Ideally, you probably want to have taken CS 162 and an upper-division stats course.",
+      "position": 75
+    },
+    {
+      "course_code": "In4matx 131",
+      "professor": "Branham",
+      "term": "S25",
+      "experience": "unknown",
+      "body": "Branham S25: So cool and sweet! Very chill class, just come to discussion and lecture, complete your work, and you’ll be fine. You will gain experience with Figma, user personas, and user research. – Julia10fghy",
+      "position": 76
+    },
+    {
+      "course_code": "In4matx 174",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "In4matx 19X?",
+      "position": 77
+    },
+    {
+      "course_code": "ICS 12",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "As a reader/grader for this class I have a different perspective, but topics are interesting imo and its a free A. -A",
+      "position": 78
+    },
+    {
+      "course_code": "ICS 60",
+      "professor": null,
+      "term": null,
+      "experience": "unknown",
+      "body": "Steinkuehler F23 Play 5 Games and do projects on 3 of them. You also have to do Perusal readings before every lecture. Overall, a fun and easy GE 3 - Deca",
+      "position": 79
+    },
+    {
+      "course_code": "ICS 139W",
+      "professor": "Denenberg",
+      "term": "F25",
+      "experience": "unknown",
+      "body": "Denenberg F25: Professor Denenberg is funny and informative. The course is an easy A. You will get out of it what you put into it. It has equal parts individual and group work, with weekly assignments. - Rose",
+      "position": 80
+    }
+  ]
+}

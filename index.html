@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Honest course reviews from UCI students. Compare workload, difficulty, professors and more. Independent; not affiliated with UC Irvine." />
+    <meta name="theme-color" content="#0064A4" />
+    <title>RateMyCourse · UCI course reviews</title>
+    <script>
+      try {
+        const t = localStorage.getItem('rmc-theme')
+        if (t === 'dark' || (t !== 'light' && matchMedia('(prefers-color-scheme: dark)').matches)) document.documentElement.classList.add('dark')
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
