@@ -1,0 +1,122 @@
+@import "tailwindcss";
+@import "@fontsource-variable/inter";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * RateMyCourse design tokens.
+ * UCI-inspired palette: UCI Blue #0064A4 (primary), UCI Gold #FFD200 (accent),
+ * Dark Blue #1B3D6D, Black #111111, White #FFFFFF, Light Gray #F5F7FA, Border Gray #E2E8F0.
+ * Gold backgrounds always pair with near-black foreground for contrast.
+ */
+:root {
+  --radius: 0.625rem;
+  --background: #ffffff;
+  --foreground: #111111;
+  --card: #ffffff;
+  --card-foreground: #111111;
+  --popover: #ffffff;
+  --popover-foreground: #111111;
+  --primary: #0064a4;
+  --primary-foreground: #ffffff;
+  --secondary: #f5f7fa;
+  --secondary-foreground: #1b3d6d;
+  --muted: #f5f7fa;
+  --muted-foreground: #526077;
+  --accent: #ffd200;
+  --accent-foreground: #111111;
+  --destructive: #c2262e;
+  --border: #e2e8f0;
+  --input: #e2e8f0;
+  --ring: #0064a4;
+  --brand-dark: #1b3d6d;
+  --surface: #f5f7fa;
+
+  /* Rating scale colours (1 = low, 5 = high). Used for difficulty / workload
+     indicators; deliberately neutral wording, a hard course is not a bad course. */
+  --scale-1: #2f9e5b;
+  --scale-2: #7cb342;
+  --scale-3: #e0a100;
+  --scale-4: #e8710a;
+  --scale-5: #d6453d;
+}
+
+.dark {
+  --background: #0d1420;
+  --foreground: #eef2f7;
+  --card: #131c2b;
+  --card-foreground: #eef2f7;
+  --popover: #131c2b;
+  --popover-foreground: #eef2f7;
+  --primary: #4aa3e0;
+  --primary-foreground: #0b1220;
+  --secondary: #1a2536;
+  --secondary-foreground: #d7e3f4;
+  --muted: #1a2536;
+  --muted-foreground: #9aa8bd;
+  --accent: #ffd200;
+  --accent-foreground: #111111;
+  --destructive: #f0646b;
+  --border: #243246;
+  --input: #2a3a51;
+  --ring: #4aa3e0;
+  --brand-dark: #9cc4ec;
+  --surface: #101826;
+}
+
+@theme inline {
+  --font-sans: "Inter Variable", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-brand-dark: var(--brand-dark);
+  --color-surface: var(--surface);
+  --color-gold: #ffd200;
+  --color-scale-1: var(--scale-1);
+  --color-scale-2: var(--scale-2);
+  --color-scale-3: var(--scale-3);
+  --color-scale-4: var(--scale-4);
+  --color-scale-5: var(--scale-5);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "cv11", "ss01";
+  }
+  ::selection {
+    background: color-mix(in srgb, var(--accent) 60%, transparent);
+    color: #111111;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
